@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lino José Gomes Das Cangas — Técnico de Suporte Informático</title>
+<meta name="description" content="Lino José Gomes Das Cangas — Técnico de Suporte Informático e Administração de Redes em Gorongosa, Moçambique. Instalação e manutenção de redes, cablagem estruturada e suporte técnico.">
+<meta name="author" content="Lino José Gomes Das Cangas">
+<meta name="theme-color" content="#0E1720">
+
+<!-- Open Graph / partilha em redes sociais -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Lino José Gomes Das Cangas — Técnico de Suporte Informático">
+<meta property="og:description" content="Redes estáveis. Suporte que resolve. Portefólio profissional de suporte informático e administração de redes.">
+<meta property="og:image" content="assets/perfil.jpg">
+<meta property="og:locale" content="pt_MZ">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Dados estruturados para motores de busca -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lino José Gomes Das Cangas",
+  "jobTitle": "Técnico de Suporte Informático & Administração de Redes",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Gorongosa",
+    "addressCountry": "MZ"
+  },
+  "telephone": "+258875416308",
+  "email": "dascangaslinojose@gmail.com",
+  "knowsAbout": ["Suporte Informático", "Administração de Redes", "Cablagem Estruturada", "Segurança da Informação"]
+}
+</script>
+
+<style>
+  /* ---------- ACESSIBILIDADE ---------- */
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+  .skip-link{
+    position:absolute;left:12px;top:-60px;z-index:100;
+    background:var(--amber,#E8A33D);color:#101820;padding:10px 16px;
+    border-radius:8px;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;
+    transition:top .2s;
+  }
+  .skip-link:focus{top:12px;}
+  a:focus-visible, button:focus-visible, .btn:focus-visible, .nav-cta:focus-visible, .whatsapp-btn:focus-visible{
+    outline:2px solid var(--teal,#3FA796);outline-offset:3px;border-radius:4px;
+  }
+  :root{
+    --bg:#0E1720;
+    --bg-panel:#141F2B;
+    --bg-panel-2:#182430;
+    --line:#26333F;
+    --text:#EDEFF2;
+    --text-dim:#8FA0AD;
+    --amber:#E8A33D;
+    --teal:#3FA796;
+    --teal-dim:#2C7A6D;
+    --danger:#E8664D;
+    --radius:10px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  ul{list-style:none;}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto;}}
+  body{
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(63,167,150,0.12), transparent 60%),
+      radial-gradient(900px 500px at -10% 20%, rgba(232,163,61,0.10), transparent 55%),
+      linear-gradient(180deg, rgba(14,23,32,0.93) 0%, rgba(14,23,32,0.97) 40%, var(--bg) 75%),
+      url('assets/fundo.jpg');
+    background-size:cover, cover, cover, cover;
+    background-position:center, center, center, center top;
+    background-attachment:scroll, scroll, scroll, fixed;
+    background-repeat:no-repeat;
+    color:var(--text);
+    font-family:'Plus Jakarta Sans', sans-serif;
+    line-height:1.6;
+  }
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  a{color:inherit;text-decoration:none;}
+  ::selection{background:var(--amber);color:#101820;}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(14,23,32,0.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 28px;
+  }
+  .brand{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:15px;letter-spacing:0.5px;display:flex;align-items:center;gap:10px;}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 8px var(--teal);animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.35;}}
+  .navlinks{display:flex;gap:26px;font-size:14px;color:var(--text-dim);}
+  .navlinks a{transition:color .2s;}
+  .navlinks a:hover{color:var(--amber);}
+  .nav-cta{
+    background:var(--teal);color:#08201C;padding:9px 16px;border-radius:8px;
+    font-size:13px;font-weight:700;font-family:'IBM Plex Mono',monospace;
+    display:flex;align-items:center;gap:8px;transition:transform .2s, background .2s;
+  }
+  .nav-cta:hover{background:#4FC0AC;transform:translateY(-1px);}
+  @media(max-width:760px){.navlinks{display:none;}}
+
+  /* ---------- HERO / TERMINAL ---------- */
+  .hero{
+    max-width:980px;margin:0 auto;padding:64px 28px 40px;
+    display:grid;grid-template-columns:0.85fr 1.15fr;gap:40px;align-items:center;
+  }
+  @media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:40px;}}
+
+  /* portrait photo card */
+  .photo-card{
+    position:relative;border-radius:16px;overflow:hidden;
+    border:1px solid var(--line);
+    box-shadow:0 30px 60px rgba(0,0,0,0.4);
+    aspect-ratio:4/5;
+  }
+  .photo-card img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.03);}
+  .photo-card::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(14,23,32,0) 55%, rgba(14,23,32,0.88) 100%);
+  }
+  .photo-tag{
+    position:absolute;left:16px;bottom:16px;z-index:2;
+    font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--text);
+    display:flex;align-items:center;gap:8px;
+  }
+  .photo-tag .d{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 8px var(--teal);animation:pulse 2s infinite;}
+  .photo-frame-corner{
+    position:absolute;top:14px;right:14px;z-index:2;
+    font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--amber);
+    background:rgba(14,23,32,0.55);padding:5px 9px;border-radius:6px;border:1px solid rgba(232,163,61,0.35);
+    letter-spacing:0.5px;
+  }
+
+  .avatar-wrap{
+    display:inline-flex;align-items:center;gap:14px;margin-bottom:24px;
+    padding:8px 20px 8px 8px;border:1px solid var(--line);border-radius:50px;
+    background:var(--bg-panel);
+  }
+  .avatar-wrap img{
+    width:64px;height:64px;border-radius:50%;object-fit:cover;
+    border:2px solid var(--teal);
+    box-shadow:0 0 0 4px rgba(63,167,150,0.15);
+  }
+  .avatar-status{display:flex;flex-direction:column;line-height:1.3;}
+  .avatar-status .name{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;color:var(--text);}
+  .avatar-status .stat{font-size:11.5px;color:var(--teal);display:flex;align-items:center;gap:5px;}
+  .avatar-status .stat .d{width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 6px var(--teal);animation:pulse 2s infinite;}
+
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--teal);
+    letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:'';width:22px;height:1px;background:var(--teal);}
+
+  h1{
+    font-size:clamp(32px,5vw,50px);font-weight:800;line-height:1.08;
+    letter-spacing:-1px;margin-bottom:14px;
+  }
+  h1 span{color:var(--amber);}
+  .role{
+    font-family:'IBM Plex Mono',monospace;color:var(--text-dim);font-size:16px;margin-bottom:22px;
+  }
+  .role .cursor{display:inline-block;width:9px;height:18px;background:var(--amber);margin-left:2px;vertical-align:middle;animation:blink 1s steps(1) infinite;}
+  @keyframes blink{50%{opacity:0;}}
+
+  .hero-desc{color:var(--text-dim);font-size:15px;max-width:480px;margin-bottom:30px;}
+
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    padding:13px 22px;border-radius:8px;font-weight:700;font-size:14px;
+    display:inline-flex;align-items:center;gap:9px;transition:all .2s ease;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--teal);color:#08201C;}
+  .btn-primary:hover{background:#4FC0AC;transform:translateY(-2px);box-shadow:0 8px 24px rgba(63,167,150,0.28);}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);}
+  .btn-ghost:hover{border-color:var(--amber);color:var(--amber);}
+
+  /* terminal card */
+  .terminal{
+    background:rgba(20,31,43,0.82);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,0.45);
+  }
+  .term-bar{
+    display:flex;align-items:center;gap:7px;padding:11px 14px;background:var(--bg-panel-2);
+    border-bottom:1px solid var(--line);
+  }
+  .term-bar span{width:10px;height:10px;border-radius:50%;}
+  .term-bar .r{background:#E8664D;} .term-bar .y{background:#E8A33D;} .term-bar .g{background:#3FA796;}
+  .term-title{margin-left:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--text-dim);}
+  .term-body{padding:20px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#B9C4CD;min-height:230px;}
+  .term-body .l{margin-bottom:9px;opacity:0;animation:fadein .4s forwards;}
+  .term-body .pr{color:var(--teal);}
+  .term-body .ok{color:var(--amber);}
+  @keyframes fadein{to{opacity:1;}}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{max-width:980px;margin:0 auto;padding:70px 28px;}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:36px;}
+  .sec-num{font-family:'IBM Plex Mono',monospace;color:var(--teal);font-size:13px;}
+  .sec-title{font-size:26px;font-weight:800;letter-spacing:-0.5px;margin:0;}
+  .sec-line{flex:1;height:1px;background:var(--line);}
+  .divider{max-width:980px;margin:0 auto;height:1px;background:var(--line);}
+
+  /* ---------- VALUE STRIP ---------- */
+  .value-strip{
+    max-width:980px;margin:0 auto;padding:0 28px 70px;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+  }
+  @media(max-width:760px){.value-strip{grid-template-columns:1fr;}}
+  .value-card{
+    background:rgba(20,31,43,0.82);backdrop-filter:blur(8px);
+    border:1px solid var(--line);border-radius:14px;padding:24px 22px;
+    transition:all .25s;
+  }
+  .value-card:hover{border-color:var(--teal);transform:translateY(-4px);}
+  .value-icon{font-size:22px;margin-bottom:14px;display:block;}
+  .value-title{font-size:15.5px;font-weight:700;margin-bottom:8px;}
+  .value-desc{font-size:13px;color:var(--text-dim);line-height:1.55;}
+
+  /* ---------- DADOS PESSOAIS ---------- */
+  .grid-info{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  @media(max-width:640px){.grid-info{grid-template-columns:1fr;}}
+  .info-cell{background:rgba(20,31,43,0.82);backdrop-filter:blur(8px);padding:16px 20px;}
+  .info-cell .k{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-bottom:5px;}
+  .info-cell .v{font-size:14.5px;color:var(--text);}
+
+  /* ---------- TIMELINE (formação / experiência) ---------- */
+  .log{border-left:2px solid var(--line);margin-left:6px;}
+  .log-item{position:relative;padding:0 0 32px 28px;}
+  .log-item:last-child{padding-bottom:0;}
+  .log-item::before{
+    content:'';position:absolute;left:-7px;top:2px;width:12px;height:12px;border-radius:50%;
+    background:var(--bg);border:2px solid var(--teal);
+  }
+  .log-year{font-family:'IBM Plex Mono',monospace;color:var(--amber);font-size:13px;font-weight:700;margin-bottom:5px;}
+  .log-title{font-size:15.5px;font-weight:600;color:var(--text);}
+
+  /* ---------- EM CAMPO ---------- */
+  .field-card{
+    position:relative;border-radius:16px;overflow:hidden;
+    border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,0.4);
+  }
+  .field-card img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s ease;}
+  .field-card:hover img{transform:scale(1.035);}
+  .field-card::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(0deg, rgba(14,23,32,0.92) 0%, rgba(14,23,32,0.05) 38%, rgba(14,23,32,0) 60%);
+  }
+  .field-caption{
+    position:absolute;left:24px;right:24px;bottom:20px;z-index:2;
+    display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;
+  }
+  .field-caption h3{font-size:19px;font-weight:700;margin-bottom:6px;}
+  .field-caption p{font-size:13.5px;color:var(--text-dim);max-width:440px;}
+  .field-badge{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--teal);
+    background:rgba(20,31,43,0.75);border:1px solid rgba(63,167,150,0.35);
+    padding:6px 12px;border-radius:20px;white-space:nowrap;backdrop-filter:blur(6px);
+  }
+
+  /* ---------- GALLERY (Em Campo) ---------- */
+  .gallery{
+    display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:repeat(2,260px);gap:18px;
+  }
+  .gallery-main{grid-column:1;grid-row:1 / span 2;}
+  .gallery-side:nth-of-type(2){grid-column:2;grid-row:1;}
+  .gallery-side:nth-of-type(3){grid-column:2;grid-row:2;}
+  @media(max-width:760px){
+    .gallery{grid-template-columns:1fr;grid-template-rows:none;}
+    .gallery-main{grid-column:1;grid-row:auto;aspect-ratio:4/3;}
+    .gallery-side{aspect-ratio:4/3;}
+    .gallery-side:nth-of-type(2), .gallery-side:nth-of-type(3){grid-column:1;grid-row:auto;}
+  }
+
+  /* ---------- APTIDÕES tags ---------- */
+  .tags{display:flex;flex-wrap:wrap;gap:10px;}
+  .tag{
+    font-family:'IBM Plex Mono',monospace;font-size:12.5px;padding:9px 14px;border-radius:7px;
+    background:rgba(20,31,43,0.82);backdrop-filter:blur(8px);border:1px solid var(--line);color:var(--text-dim);
+    transition:all .2s;
+  }
+  .tag:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px);}
+
+  /* ---------- FERRAMENTAS ---------- */
+  .tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;}
+  .tool-card{
+    background:rgba(20,31,43,0.82);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px;text-align:center;transition:all .2s;
+  }
+  .tool-card:hover{border-color:var(--amber);transform:translateY(-3px);}
+  .tool-name{font-size:13.5px;font-weight:600;}
+
+  /* ---------- CONTACT / FOOTER ---------- */
+  .contact-wrap{
+    background:linear-gradient(135deg, rgba(20,31,43,0.9) 0%, rgba(24,36,48,0.9) 100%);
+    backdrop-filter:blur(10px);
+    border:1px solid var(--line);border-radius:16px;padding:52px 40px;text-align:center;
+    position:relative;overflow:hidden;
+  }
+  .contact-wrap::before{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(500px 200px at 50% 0%, rgba(63,167,150,0.14), transparent 70%);
+    pointer-events:none;
+  }
+  .contact-wrap h2{font-size:28px;font-weight:800;margin-bottom:10px;}
+  .contact-wrap p{color:var(--text-dim);margin-bottom:30px;font-size:15px;}
+  .whatsapp-btn{
+    display:inline-flex;align-items:center;gap:12px;background:#25D366;color:#08201C;
+    padding:16px 30px;border-radius:12px;font-weight:800;font-size:16px;
+    box-shadow:0 12px 30px rgba(37,211,102,0.28);transition:all .25s;
+    animation:pulseGlow 2.4s infinite;
+  }
+  @keyframes pulseGlow{
+    0%,100%{box-shadow:0 12px 30px rgba(37,211,102,0.28);}
+    50%{box-shadow:0 12px 40px rgba(37,211,102,0.5);}
+  }
+  .whatsapp-btn:hover{transform:translateY(-3px) scale(1.03);}
+  .whatsapp-btn svg{width:24px;height:24px;}
+  .contact-sub{margin-top:22px;display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--text-dim);}
+  .contact-sub a:hover{color:var(--amber);}
+  .contact-avatar{
+    width:78px;height:78px;border-radius:50%;object-fit:cover;
+    border:2px solid var(--teal);box-shadow:0 0 0 4px rgba(63,167,150,0.15);
+    margin-bottom:18px;position:relative;z-index:1;
+  }
+
+  footer{text-align:center;padding:30px 20px;color:var(--text-dim);font-size:12.5px;font-family:'IBM Plex Mono',monospace;border-top:1px solid var(--line);margin-top:20px;background:rgba(14,23,32,0.75);backdrop-filter:blur(6px);}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Saltar para o conteúdo principal</a>
+
+<nav aria-label="Navegação principal">
+  <div class="brand"><span class="dot" aria-hidden="true"></span>L.CANGAS<span style="color:var(--text-dim);font-weight:400;">/suporte-ti</span></div>
+  <div class="navlinks">
+    <a href="#sobre">Perfil</a>
+    <a href="#formacao">Formação</a>
+    <a href="#experiencia">Experiência</a>
+    <a href="#emcampo">Em Campo</a>
+    <a href="#aptidoes">Aptidões</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+  <a class="nav-cta" href="https://wa.me/258875416308" target="_blank" rel="noopener">
+    <span aria-hidden="true">▸</span> Falar agora
+  </a>
+</nav>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<div class="hero" id="sobre">
+  <div class="photo-card">
+    <img src="assets/perfil.jpg" alt="Foto de Lino José Gomes Das Cangas">
+    <div class="photo-frame-corner">HARDWARE · TI</div>
+    <div class="photo-tag"><span class="d"></span>Gorongosa, Moçambique</div>
+  </div>
+
+  <div>
+    <div class="eyebrow">Redes estáveis. Suporte que resolve.</div>
+    <h1>Lino José Gomes<br><span>Das Cangas</span></h1>
+    <div class="role">&gt; Técnico de Suporte Informático & Administração de Redes<span class="cursor"></span></div>
+    <p class="hero-desc">
+      Transformo problemas de TI em soluções rápidas e infra-estruturas de rede em sistemas
+      estáveis e bem organizados. Rigor técnico, resposta ágil e total confidencialidade —
+      tudo o que precisa de um profissional em quem pode confiar.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://wa.me/258875416308" target="_blank" rel="noopener">
+        💬 Contactar via WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#experiencia">Ver percurso</a>
+    </div>
+
+    <div class="terminal" style="margin-top:28px;" aria-hidden="true">
+      <div class="term-bar">
+        <span class="r"></span><span class="y"></span><span class="g"></span>
+        <span class="term-title">STI</span>
+      </div>
+      <div class="term-body">
+        <div class="l" style="animation-delay:.1s"><span class="pr"></span> Técnico de Suporte TI</div>
+        <div class="l" style="animation-delay:.4s">Lino das Cangas</div>
+        <div class="l" style="animation-delay:.8s"><span class="pr"></span>Disponibilidade</div>
+        <div class="l" style="animation-delay:1.1s"><span class="ok"></span> Disponível para Contratação</div>
+        <div class="l" style="animation-delay:1.8s">Suporte Informático · Redes</div>
+        <div class="l" style="animation-delay:2.0s">Segurança da Informação · Excel</div>
+        <div class="l" style="animation-delay:2.2s">Kobo Collect · ODK · SIG</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- VALUE STRIP -->
+<h2 class="sr-only">Porque trabalhar comigo</h2>
+<div class="value-strip">
+  <div class="value-card">
+    <span class="value-icon" aria-hidden="true">⚡</span>
+    <h3 class="value-title">Resposta rápida</h3>
+    <p class="value-desc">Problemas de rede ou suporte resolvidos com agilidade, sem interromper o seu trabalho.</p>
+  </div>
+  <div class="value-card">
+    <span class="value-icon" aria-hidden="true">🔒</span>
+    <h3 class="value-title">Sigilo garantido</h3>
+    <p class="value-desc">Os seus dados e sistemas tratados com profissionalismo e total confidencialidade.</p>
+  </div>
+  <div class="value-card">
+    <span class="value-icon" aria-hidden="true">🌐</span>
+    <h3 class="value-title">Infra-estrutura sólida</h3>
+    <p class="value-desc">Redes organizadas, documentadas e preparadas para crescer com o seu negócio.</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- DADOS PESSOAIS -->
+<section id="dados">
+  <div class="sec-head"><span class="sec-num" aria-hidden="true">00</span><h2 class="sec-title">Dados Pessoais</h2><span class="sec-line" aria-hidden="true"></span></div>
+  <dl class="grid-info">
+    <div class="info-cell"><dt class="k">Nome completo</dt><dd class="v">Lino José Gomes Das Cangas</dd></div>
+    <div class="info-cell"><dt class="k">Data de nascimento</dt><dd class="v">17 de Maio de 2005</dd></div>
+    <div class="info-cell"><dt class="k">Filiação</dt><dd class="v">José Gomes das Cangas e Inês Branquinho</dd></div>
+    <div class="info-cell"><dt class="k">Nacionalidade</dt><dd class="v">Moçambicana</dd></div>
+    <div class="info-cell"><dt class="k">Natural de</dt><dd class="v">Mopeia — Zambézia</dd></div>
+    <div class="info-cell"><dt class="k">Sexo</dt><dd class="v">Masculino</dd></div>
+    <div class="info-cell"><dt class="k">Estado civil</dt><dd class="v">Solteiro</dd></div>
+    <div class="info-cell"><dt class="k">Residência</dt><dd class="v">Beira-Sofala</dd></div>
+    <div class="info-cell"><dt class="k"></dt><dd class="v"></dd></div>
+  </dl>
+</section>
+
+<div class="divider"></div>
+
+<!-- FORMAÇÃO -->
+<section id="formacao">
+  <div class="sec-head"><span class="sec-num" aria-hidden="true">01</span><h2 class="sec-title">Formação Profissional</h2><span class="sec-line" aria-hidden="true"></span></div>
+  <ul class="log">
+    <li class="log-item">
+      <div class="log-year">2025</div>
+      <div class="log-title">Curso de Segurança da Informação Básico — Password</div>
+    </li>
+    <li class="log-item">
+      <div class="log-year">2025</div>
+      <div class="log-title">Curso de Suporte Informático — IMPG</div>
+    </li>
+    <li class="log-item">
+      <div class="log-year">2024</div>
+      <div class="log-title">Curso de Excel Avançado — Centro de Formação ABED</div>
+    </li>
+    <li class="log-item">
+      <div class="log-year">2023</div>
+      <div class="log-title">Capacitação no Pacote Microsoft Office</div>
+    </li>
+    <li class="log-item">
+      <div class="log-year">2022</div>
+      <div class="log-title">Curso de Informática Básica</div>
+    </li>
+  </ul>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIÊNCIA -->
+<section id="experiencia">
+  <div class="sec-head"><span class="sec-num" aria-hidden="true">02</span><h2 class="sec-title">Experiência Profissional</h2><span class="sec-line" aria-hidden="true"></span></div>
+  <ul class="log">
+    <li class="log-item">
+      <div class="log-year">2024</div>
+      <div class="log-title">Administrador de Rede — Vodacom</div>
+    </li>
+    <li class="log-item">
+      <div class="log-year">2023</div>
+      <div class="log-title">Recolha de dados com Microsoft Excel — UNICEF</div>
+    </li>
+  </ul>
+
+  <div style="margin-top:44px;">
+    <h3 class="sec-num" style="margin-bottom:16px;display:block;font-size:13px;">FERRAMENTAS E SISTEMAS</h3>
+    <ul class="tools">
+      <li class="tool-card"><span class="tool-name">Microsoft Excel</span></li>
+      <li class="tool-card"><span class="tool-name">Microsoft Word</span></li>
+      <li class="tool-card"><span class="tool-name">Kobo Collect</span></li>
+      <li class="tool-card"><span class="tool-name">ODK</span></li>
+      <li class="tool-card"><span class="tool-name">Gmail</span></li>
+      <li class="tool-card"><span class="tool-name">Microsoft Teams</span></li>
+      <li class="tool-card"><span class="tool-name">Zoom</span></li>
+      <li class="tool-card"><span class="tool-name">SIG (Sistemas de Informação Geográfica)</span></li>
+    </ul>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EM CAMPO -->
+<section id="emcampo">
+  <div class="sec-head"><span class="sec-num" aria-hidden="true">02.1</span><h2 class="sec-title">Em Campo</h2><span class="sec-line" aria-hidden="true"></span></div>
+  <div class="gallery">
+    <figure class="field-card gallery-main">
+      <img src="assets/campo-bastidores-rede.jpg" alt="Bastidor de rede com switches Cisco, Juniper e Fortinet organizados e cablagem estruturada codificada por cores num data center" loading="lazy">
+      <figcaption class="field-caption">
+        <div>
+          <h3>Bastidores e infraestrutura de rede</h3>
+          <p>Organização de cablagem estruturada, switches e firewalls em bastidores — redes estáveis, documentadas e prontas para crescer.</p>
+        </div>
+        <span class="field-badge">infraestrutura de rede</span>
+      </figcaption>
+    </figure>
+
+    <figure class="field-card gallery-side">
+      <img src="assets/campo-cablagem-altura.jpg" alt="Técnico a instalar cabo Cat6 num ponto de rede no exterior de um edifício, em trabalho de cablagem em altura" loading="lazy">
+      <figcaption class="field-caption">
+        <div>
+          <h3>Instalação em altura</h3>
+          <p>Passagem e fixação de cabo Cat6 em pontos de difícil acesso, com segurança e precisão.</p>
+        </div>
+        <span class="field-badge">cablagem estruturada</span>
+      </figcaption>
+    </figure>
+
+    <figure class="field-card gallery-side">
+      <img src="assets/campo-crimpagem-rj45.jpg" alt="Técnico a crimpar conectores RJ45 num cabo de rede, com alicate de crimpagem, testador de cabos e ferramentas no chão" loading="lazy">
+      <figcaption class="field-caption">
+        <div>
+          <h3>Crimpagem e certificação</h3>
+          <p>Preparação e teste de cabos de rede ponta a ponta, garantindo ligações fiáveis e sem perdas de sinal.</p>
+        </div>
+        <span class="field-badge">terminação de cabos</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- APTIDÕES -->
+<section id="aptidoes">
+  <div class="sec-head"><span class="sec-num" aria-hidden="true">03</span><h2 class="sec-title">Aptidões</h2><span class="sec-line" aria-hidden="true"></span></div>
+  <ul class="tags">
+    <li class="tag">Assiduidade no trabalho</li>
+    <li class="tag">Boa comunicação com a equipa</li>
+    <li class="tag">Alto sentido de responsabilidade</li>
+    <li class="tag">Boas relações interpessoais</li>
+    <li class="tag">Sigilo profissional</li>
+    <li class="tag">Colaboração em equipa</li>
+    <li class="tag">Rápida aprendizagem</li>
+    <li class="tag">Recolha de dados digitais</li>
+    <li class="tag">Boa capacidade de expressão</li>
+    <li class="tag">Alto grau de dedicação</li>
+  </ul>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="contact-wrap">
+    <img class="contact-avatar" src="assets/perfil.jpg" alt="Lino José Gomes Das Cangas" loading="lazy">
+    <h2>Precisa de uma rede que simplesmente funciona?</h2>
+    <p>Do diagnóstico à solução — resposta rápida e directa. Clique abaixo e vamos resolver isto juntos.</p>
+    <a class="whatsapp-btn" href="https://wa.me/258875416308" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.79 14.15c-.24.68-1.4 1.32-1.93 1.4-.5.08-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.6-2.9-1.25-4.79-4.17-4.93-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2 .9 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.17.29.75 1.24 1.61 2 1.11.99 2.04 1.3 2.33 1.45.29.14.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.68-.17 1.36Z"/></svg>
+      Iniciar conversa no WhatsApp
+    </a>
+    <div class="contact-sub">
+      <a href="tel:+258875416308"><span aria-hidden="true">📞</span> +258 87 541 6308</a>
+      <a href="mailto:dascangaslinojose@gmail.com"><span aria-hidden="true">✉️</span> dascangaslinojose@gmail.com</a>
+      <span><span aria-hidden="true">📍</span> Gorongosa, Moçambique</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Lino José Gomes Das Cangas — Técnico de Suporte Informático</p>
+</footer>
+
+</body>
+</html>
